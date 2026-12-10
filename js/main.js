@@ -26,7 +26,12 @@
 
   /* ---------- Header shadow ---------- */
   const nav = document.querySelector('.nav');
-  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 10);
+  const mbar = document.querySelector('.mbar');
+  const onScroll = () => {
+    nav.classList.toggle('scrolled', window.scrollY > 10);
+    // mobile call bar: appear once the hero's own call buttons are scrolled past
+    if (mbar) mbar.classList.toggle('show', window.scrollY > 520);
+  };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 

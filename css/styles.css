@@ -393,7 +393,7 @@ footer ul a:hover{color:var(--green)}
 
 /* overflow + small-screen polish */
 html,body{overflow-x:clip}
-.hero .chips{margin-top:0}
+.hero .chips{margin-top:34px}
 @media (max-width:680px){
   .topbar .items{display:none}
   .topbar .wrap{justify-content:center;height:40px;font-size:13px}
@@ -415,3 +415,213 @@ html,body{overflow-x:clip}
 html{scroll-padding-top:120px}
 @media (max-width:680px){html{scroll-padding-top:92px}}
 section[id]{scroll-margin-top:0}
+
+/* =========================================================
+   Mobile polish — tuned for 320px to 480px
+   ========================================================= */
+.rev .who .av{color:#fff;flex:none}
+fieldset{min-width:0}
+.est{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media (max-width:1100px){.est{grid-template-columns:minmax(0,1fr)}}
+.mbar{transition:transform .35s ease,opacity .35s ease}
+@media (max-width:680px){
+  .mbar{transform:translateY(140%);opacity:0;pointer-events:none}
+  .mbar.show{transform:none;opacity:1;pointer-events:auto}
+}
+@media (max-width:480px){
+  .wrap{padding:0 18px}
+  .h2,.band h2,.est .left h2{font-size:clamp(32px,9.6vw,40px);line-height:1.02}
+  .lead{font-size:17px}
+  .eyebrow{font-size:12px;gap:8px}.eyebrow::before{width:22px}
+
+  /* header */
+  .topbar .wrap{height:36px;font-size:12.5px}
+  .nav .wrap{height:68px}
+  .nav .logo img{height:44px}
+  .menu-btn{width:44px;height:44px;border-radius:12px}
+  .mobile-menu{padding-top:120px}
+  .mobile-menu a.link{font-size:30px}
+  html{scroll-padding-top:84px}
+
+  /* hero */
+  .hero{padding:22px 0 28px}
+  .hero .grid{gap:32px}
+  .g-badge{gap:8px;padding:7px 14px 7px 7px;max-width:100%}
+  .g-badge .g{width:28px;height:28px}
+  .g-badge .g svg{width:16px;height:16px}
+  .g-badge .stars svg{width:13px;height:13px}
+  .g-badge .txt{font-size:13px;white-space:nowrap}
+  .hero h1{font-size:clamp(40px,12.4vw,54px);margin:20px 0 16px;line-height:1}
+  .hero .lead{font-size:17px;margin-bottom:26px}
+  .btn-xl{font-size:19px;padding:18px 24px}
+  .hero .ctas{gap:10px}
+  .hero .chips{margin-top:22px;gap:8px}
+  .chip{font-size:13px;padding:8px 13px}
+  .hero .photo{height:clamp(280px,88vw,360px)}
+  .hero .photo .main{border-radius:22px}
+  .hero .photo .resp{left:12px;right:12px;bottom:12px;padding:14px 16px;gap:12px}
+  .hero .photo .resp .ic{width:42px;height:42px;border-radius:12px;flex:none}
+  .hero .photo .resp .ic svg{width:22px;height:22px}
+  .hero .photo .resp b{font-size:18px}
+  .hero .photo .resp span{font-size:13px;line-height:1.35;display:block}
+  .hero .photo .tag{top:12px;right:12px;font-size:12.5px;padding:8px 12px}
+
+  /* trust */
+  .trust{padding:12px 0 44px}
+  .trust .row{border-radius:22px}
+  .trust .item{padding:20px;gap:14px}
+  .trust .ic{width:44px;height:44px;border-radius:13px}
+  .trust .ic svg{width:22px;height:22px}
+  .trust h4{font-size:18px;margin-top:2px}
+  .trust p{font-size:14.5px}
+
+  /* ticker */
+  .ticker{padding:14px 0;margin-bottom:56px}
+  .ticker-item{font-size:19px;gap:18px;padding-right:18px}
+  .ticker-item svg{width:15px;height:15px}
+
+  /* section heads */
+  .sec-head{gap:16px;margin-bottom:28px}
+  .sec-head h2{margin-top:14px}
+
+  /* services */
+  .services{padding-bottom:64px}
+  .svc-grid{gap:16px}
+  .svc{border-radius:22px}
+  .svc .ph{height:190px}
+  .svc .num{left:14px;top:14px;font-size:13px}
+  .svc .body{padding:20px}
+  .svc h3{font-size:24px;margin-bottom:8px}
+  .svc p{font-size:15px;margin-bottom:16px}
+  .svc ul{margin-bottom:18px;gap:6px}
+  .svc li{font-size:14px}
+  .svc .more{font-size:15.5px;padding-top:16px}
+  .svc .more .arrow{width:38px;height:38px}
+
+  /* call band */
+  .band{padding:44px 0}
+  .band .wrap{gap:24px}
+  .band p{font-size:16.5px;margin-top:12px}
+  .band .call{width:100%;gap:10px}
+  .band .num{font-size:clamp(30px,10vw,40px)}
+  .band .call .btn{width:100%;justify-content:center}
+
+  /* warning signs */
+  .signs{padding:64px 0}
+  .signs .grid{gap:36px}
+  .signs .photo{height:clamp(300px,95vw,400px);border-radius:22px}
+  .signs .photo .over{left:12px;right:12px;bottom:12px;padding:14px 14px 14px 16px;gap:12px;border-radius:14px}
+  .signs .photo .over b{font-size:17px}
+  .signs .photo .over span{font-size:13px}
+  .signs .photo .over .btn{padding:12px 16px!important;font-size:15px!important;flex:none}
+  .signs h2{margin:14px 0}
+  .sign-list{gap:10px;margin:24px 0 26px}
+  .sign{padding:16px;gap:12px;border-radius:16px}
+  .sign .n{width:30px;height:30px;font-size:13px;border-radius:9px}
+  .sign b{font-size:16px}
+  .sign span{font-size:14px}
+  .signs .grid>div>.btn{width:100%;justify-content:center}
+
+  /* process */
+  .process{padding:64px 0}
+  .steps{gap:14px;margin-top:32px}
+  .step{padding:24px 22px 26px;border-radius:22px}
+  .step .ic{width:48px;height:48px;margin-bottom:28px;border-radius:14px}
+  .step .ic svg{width:24px;height:24px}
+  .step .big{font-size:96px;top:18px;right:18px}
+  .step h3{font-size:24px}
+  .step p{font-size:15px}
+
+  /* reviews */
+  .reviews{padding:64px 0}
+  .rev-top{gap:22px;margin-bottom:28px}
+  .rev-score{width:100%;gap:14px;padding:16px 18px;border-radius:20px}
+  .rev-score .g{width:44px;height:44px;flex:none}
+  .rev-score .g svg{width:24px;height:24px}
+  .rev-score .s{font-size:36px}
+  .rev-score .stars svg{width:16px;height:16px}
+  .rev-score small{font-size:12.5px}
+  .rev-grid{gap:14px}
+  .rev{padding:22px;border-radius:22px}
+  .rev .top{margin-bottom:14px}
+  .rev q{font-size:16.5px}
+  .rev figcaption{margin-top:18px}
+  .rev .who{gap:12px;padding-top:18px}
+  .rev .av{width:40px;height:40px;font-size:15px}
+  .rev .who b{font-size:15px}
+  .rev .who span:not(.av){font-size:13px}
+
+  /* estimate */
+  .estimate{padding-bottom:64px}
+  .est{border-radius:22px}
+  .est .left{min-height:0;padding:30px 20px;gap:28px}
+  .est .left h2{margin:14px 0 12px}
+  .est .left p{font-size:16px}
+  .est .left .callbox{padding:18px}
+  .est .left .callbox .num{font-size:clamp(28px,9vw,34px)}
+  .est .left .callbox span{font-size:13px}
+  form{padding:28px 20px}
+  form h3{font-size:26px}
+  form .sub{margin-bottom:22px}
+  .field{margin-bottom:16px}
+  .field input,.field select,.field textarea{padding:13px 14px}
+  .pills{gap:6px}
+  .pills label{font-size:13px;padding:8px 12px}
+  form .btn{font-size:18px;padding:18px 20px}
+
+  /* faq */
+  .faq{padding-bottom:64px}
+  .faq .grid{gap:32px}
+  .faq h2{margin:14px 0}
+  .area{margin-top:24px;border-radius:22px}
+  .area .ph{height:170px}
+  .area .in{padding:18px 20px}
+  .area b{font-size:18px}
+  .area .towns span{font-size:13px}
+  details{padding:0 18px;border-radius:16px;margin-bottom:10px}
+  summary{font-size:17px;padding:18px 0;gap:14px;line-height:1.25}
+  summary .pm{width:32px;height:32px;font-size:20px}
+  details p{font-size:15.5px;padding-bottom:18px}
+
+  /* final cta */
+  .final .wrap{padding-top:64px;padding-bottom:64px}
+  .final h2{font-size:clamp(40px,12.5vw,56px);line-height:1}
+  .final p{font-size:17px;margin:18px 0 28px}
+  .final .ctas{gap:10px}
+  .final .ctas .btn{width:100%;justify-content:center}
+  .final .bg::after{background:linear-gradient(180deg,rgba(20,20,20,.7) 0%,rgba(20,20,20,.9) 100%)}
+
+  /* footer */
+  footer{padding:56px 0 110px}
+  .f-grid{grid-template-columns:1fr 1fr;gap:32px 20px;padding-bottom:36px}
+  .f-grid>div:first-child,.f-grid>div:last-child{grid-column:1/-1}
+  footer .logo img{height:64px;margin-bottom:16px}
+  footer ul{font-size:14.5px}
+  footer .fnum{font-size:30px}
+  footer .btn{width:100%;justify-content:center}
+  .f-bot{font-size:13px}
+
+  /* sticky call bar */
+  .mbar{left:10px;right:10px;bottom:10px;gap:8px}
+  .mbar a{padding:14px 10px;font-size:15px}
+}
+@media (max-width:360px){
+  .wrap{padding:0 16px}
+  .topbar .wrap{font-size:11.5px}
+  .g-badge .gw{display:none}
+  .hero .chips .chip{font-size:12.5px}
+  .btn-xl{font-size:18px;padding:17px 20px}
+  .svc .more{font-size:14.5px}
+  .signs .photo .over{flex-direction:column;align-items:stretch}
+  .signs .photo .over .btn{justify-content:center}
+  .f-grid{grid-template-columns:1fr}
+}
+.f-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.field input,.field select,.field textarea{width:100%;min-width:0}
+@media (max-width:680px){.f-row{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){
+  .est .left .callbox{padding:16px 18px}
+  .est .left .callbox .num{white-space:nowrap;font-size:clamp(24px,7.6vw,34px)}
+  .hero .photo .resp b{font-size:clamp(16px,5vw,18px)}
+}
+form .fine a,.topbar a,.band .num,footer .fnum{white-space:nowrap}
