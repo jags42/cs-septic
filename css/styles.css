@@ -410,3 +410,8 @@ html,body{overflow-x:clip}
   .f-bot{flex-direction:column;gap:8px}
 }
 @media (max-width:680px){.est .left .callbox .num{font-size:34px}}
+
+/* Anchor links: land sections below the sticky header (header is 96px desktop, 76px mobile) */
+html{scroll-padding-top:120px}
+@media (max-width:680px){html{scroll-padding-top:92px}}
+section[id]{scroll-margin-top:0}
